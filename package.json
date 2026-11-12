@@ -1,5 +1,5 @@
 {
-	"name": "duonn-atrium",
+	"name": "duonn-atrium20",
 	"version": "0.1.0",
 	"main": "dist/main.js",
 	"type": "module",
@@ -16,7 +16,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/bitfocus/companion-module-duonn-atrium.git"
+		"url": "git+https://github.com/bitfocus/companion-module-duonn-atrium20.git"
 	},
 	"engines": {
 		"node": "^26",

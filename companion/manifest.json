@@ -1,14 +1,14 @@
 {
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
 	"type": "connection",
-	"id": "duonn-atrium",
+	"id": "duonn-atrium20",
 	"name": "Duonn Atrium",
 	"shortname": "atrium",
 	"description": "Control Duonn Atrium digital mixers: mute, faders, DCA, input gain and channel EQ, with live feedback",
 	"version": "0.1.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-duonn-atrium.git",
-	"bugs": "https://github.com/bitfocus/companion-module-duonn-atrium/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-duonn-atrium20.git",
+	"bugs": "https://github.com/bitfocus/companion-module-duonn-atrium20/issues",
 	"maintainers": [
 		{
 			"name": "Gabriel Souza"

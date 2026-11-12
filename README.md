@@ -1,4 +1,4 @@
-# companion-module-duonn-atrium
+# companion-module-duonn-atrium20
 
 Bitfocus Companion module for Duonn Atrium digital mixers (Atrium 20). Mute, faders, DCA, input gain and channel EQ, with live feedback from the console.
 
